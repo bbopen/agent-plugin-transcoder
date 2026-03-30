@@ -1,0 +1,76 @@
+[
+  {
+    "id": "compound-engineering",
+    "pluginName": "compound-engineering",
+    "sourceRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/sources/compound-engineering/plugins/compound-engineering",
+    "generatedRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/compound-engineering",
+    "rationale": "Reference plugin with an existing Claude-to-Codex conversion pipeline.",
+    "sourceFileCount": 173,
+    "generatedClaudeFileCount": 173,
+    "claudeValidation": {
+      "status": "passed",
+      "summary": "passed",
+      "output": "Validating plugin manifest: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/compound-engineering/claude/plugins/compound-engineering/.claude-plugin/plugin.json\n\n✔ Validation passed"
+    },
+    "sourceSkillCount": 41,
+    "sourceCommandCount": 0,
+    "sourceAgentCount": 48,
+    "sourceHookPath": null,
+    "generatedSkillCount": 89,
+    "generatedCodexAgentCount": 48,
+    "generatedCompatHooks": false,
+    "codexValidationErrors": [],
+    "warnings": [],
+    "assertionFailures": []
+  },
+  {
+    "id": "claude-mem",
+    "pluginName": "claude-mem",
+    "sourceRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/sources/claude-mem/plugin",
+    "generatedRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/claude-mem",
+    "rationale": "Runtime-heavy plugin with MCP and nested hook config.",
+    "sourceFileCount": 69,
+    "generatedClaudeFileCount": 69,
+    "claudeValidation": {
+      "status": "passed",
+      "summary": "passed",
+      "output": "Validating plugin manifest: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/claude-mem/claude/plugins/claude-mem/.claude-plugin/plugin.json\n\n✔ Validation passed"
+    },
+    "sourceSkillCount": 5,
+    "sourceCommandCount": 0,
+    "sourceAgentCount": 0,
+    "sourceHookPath": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/sources/claude-mem/plugin/hooks/hooks.json",
+    "generatedSkillCount": 5,
+    "generatedCodexAgentCount": 0,
+    "generatedCompatHooks": true,
+    "codexValidationErrors": [],
+    "warnings": [],
+    "assertionFailures": []
+  },
+  {
+    "id": "SuperClaude_Plugin",
+    "pluginName": "sc",
+    "sourceRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/sources/SuperClaude_Plugin",
+    "generatedRoot": "/Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc",
+    "rationale": "Command-heavy and agent-heavy plugin with broad workflow surface.",
+    "sourceFileCount": 109,
+    "generatedClaudeFileCount": 109,
+    "claudeValidation": {
+      "status": "passed_with_warnings",
+      "summary": "passed with warnings",
+      "output": "Validating plugin manifest: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/.claude-plugin/plugin.json\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/IMPLEMENTATION_SUMMARY.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/README.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/context-orchestrator.md\n\n⚠ Found 1 warning:\n\n  ❯ description: No description in frontmatter. A description helps users and Claude understand when to use this agent.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/documentation-specialist.md\n\n⚠ Found 1 warning:\n\n  ❯ description: No description in frontmatter. A description helps users and Claude understand when to use this agent.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/metrics-analyst.md\n\n⚠ Found 1 warning:\n\n  ❯ description: No description in frontmatter. A description helps users and Claude understand when to use this agent.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/ContextEngineering/output-architect.md\n\n⚠ Found 1 warning:\n\n  ❯ description: No description in frontmatter. A description helps users and Claude understand when to use this agent.\n\nValidating agent: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/agents/sc-README.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\nValidating command: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/commands/sc-README.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\nValidating command: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/commands/sc-agent.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\nValidating command: /Users/brettbonner/code/personal/agent-plugin-transcoder/examples/benchmarks/build/sc/claude/plugins/sc/commands/sc-business-panel.md\n\n⚠ Found 1 warning:\n\n  ❯ frontmatter: No frontmatter block found. Add YAML frontmatter between --- delimiters at the top of the file to set description and other metadata.\n\n✔ Validation passed with warnings"
+    },
+    "sourceSkillCount": 0,
+    "sourceCommandCount": 32,
+    "sourceAgentCount": 24,
+    "sourceHookPath": null,
+    "generatedSkillCount": 56,
+    "generatedCodexAgentCount": 24,
+    "generatedCompatHooks": false,
+    "codexValidationErrors": [],
+    "warnings": [
+      "Claude validation emitted warnings; inspect the validation output block."
+    ],
+    "assertionFailures": []
+  }
+]

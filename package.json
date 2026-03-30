@@ -1,0 +1,26 @@
+{
+  "name": "agent-plugin-transcoder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate Claude and Codex plugin packages from one canonical agent plugin repo.",
+  "type": "module",
+  "bin": {
+    "agent-plugin-transcoder": "./src/cli.ts"
+  },
+  "scripts": {
+    "transcode": "tsx src/cli.ts",
+    "benchmarks": "tsx src/benchmarks.ts",
+    "runtime-smoke": "tsx src/runtime-smoke.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/**/*.test.ts",
+    "check": "npm run typecheck && npm run test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
